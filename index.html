@@ -146,11 +146,12 @@
       <article class="card" data-accent="violet">
         <div class="card__top"><span class="card__glyph" data-script="greek">Α</span><span class="card__tag">In development</span></div>
         <h3 class="card__h">The Septuagint</h3>
-        <p class="card__p">A Text-Fabric edition of the Greek text, under construction at CenterBLC. The repository holds the conversion pipeline and the dataset as it grows.</p>
+        <p class="card__p">Rahlfs’ 1935 edition of the Greek Old Testament as a Text-Fabric dataset, built at CenterBLC from the CATSS morphology and enriched with new features. Work on it continues.</p>
         <dl class="facts">
-          <dt>Status</dt><dd>No release yet — follow the repository</dd>
+          <dt>Edition</dt><dd>Rahlfs 1935, via CATSS and Eliran Wong’s conversion</dd>
+          <dt>Release</dt><dd>v1.0.1, with further work in progress</dd>
         </dl>
-        <p class="card__links"><a href="https://github.com/CenterBLC/MT-LXX">Repository<span aria-hidden="true"> ↗</span></a></p>
+        <p class="card__links"><a href="https://github.com/CenterBLC/LXX">Repository<span aria-hidden="true"> ↗</span></a><a href="https://doi.org/10.5281/zenodo.5807147">DOI<span aria-hidden="true"> ↗</span></a><a class="lic" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></p>
       </article>
 
     </div>
@@ -310,7 +311,7 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
   <div class="wrap">
     <header class="shead shead--dark">
       <p class="label">Team</p>
-      <h2 class="shead__h">A collaboration of six</h2>
+      <h2 class="shead__h">A collaboration of seven</h2>
       <p class="shead__p">CACCHT works together with specialists in each field to build the datasets.</p>
     </header>
     <ul class="people">
@@ -320,6 +321,7 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
       <li><span class="people__n">Christian Canu Højgaard</span><span class="people__i">Fjellhaug International University College</span></li>
       <li><span class="people__n">Martin Ehrensvärd</span><span class="people__i">University of Copenhagen</span></li>
       <li><span class="people__n"><a href="https://www.robertrezetko.com">Robert Rezetko</a></span><span class="people__i">University of Arizona and University of Copenhagen</span></li>
+      <li><span class="people__n">Aren Wilson-Wright</span><span class="people__i">University of Chicago</span></li>
     </ul>
     <p class="thanks">With Stefan Schorch and the Samaritanus project, Martin Abegg, Tania Notarius, Alex Sosnovshchenko, Kseniia Yerofeieva, and colleagues at the <a href="https://etcbc.nl">ETCBC</a>.</p>
   </div>
@@ -449,6 +451,14 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
               "name": "University of Copenhagen"
             }
           ]
+        },
+        {
+          "@type": "Person",
+          "name": "Aren Wilson-Wright",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "University of Chicago"
+          }
         }
       ],
       "sameAs": [
@@ -650,10 +660,12 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
     },
     {
       "@type": "Dataset",
-      "@id": "https://caccht.github.io/#lxx",
-      "name": "The Septuagint (Text-Fabric dataset, in development)",
-      "description": "A Text-Fabric edition of the Greek text of the Septuagint, under construction at CenterBLC. The repository holds the conversion pipeline and the dataset as it grows.",
-      "url": "https://github.com/CenterBLC/MT-LXX",
+      "@id": "https://doi.org/10.5281/zenodo.5807147",
+      "name": "The Septuagint: Rahlfs' LXX 1935 (Text-Fabric dataset)",
+      "description": "Rahlfs' 1935 edition of the Septuagint as a Text-Fabric dataset, built at CenterBLC from the CATSS morphology and enriched with new features. Work in progress.",
+      "url": "https://github.com/CenterBLC/LXX",
+      "identifier": "https://doi.org/10.5281/zenodo.5807147",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "isAccessibleForFree": true,
       "inLanguage": "grc",
       "keywords": [
