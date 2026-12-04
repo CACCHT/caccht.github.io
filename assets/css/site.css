@@ -26,6 +26,7 @@
   --oxblood:    #6f1f1c;
   --ochre:      #8f6b32;
   --umber:      #5b3a24;
+  --slate:      #3e5563;
 
   --f-text: "Source Serif 4", "Noto Serif Hebrew", Georgia, "Times New Roman", serif;
   --f-head: "IBM Plex Sans", "Noto Sans Hebrew", "Helvetica Neue", Arial, sans-serif;
@@ -180,6 +181,7 @@ a:hover { color: var(--accent-dark); }
 [data-script="samaritan"] { font-family: "Noto Sans Samaritan", var(--f-text); }
 [data-script="syriac"]    { font-family: "Noto Sans Syriac", var(--f-text); }
 [data-script="ugaritic"]  { font-family: "Noto Sans Ugaritic", var(--f-text); }
+[data-script="phoenician"] { font-family: "Noto Sans Phoenician", var(--f-text); }
 [data-script="greek"]     { font-family: "Noto Serif", var(--f-text); }
 
 /* ── Sections ────────────────────────────────────────── */
@@ -226,6 +228,7 @@ a:hover { color: var(--accent-dark); }
 .card[data-accent="terracotta"] { --card-accent: var(--terracotta); }
 .card[data-accent="violet"]     { --card-accent: var(--violet); }
 .card[data-accent="umber"]      { --card-accent: var(--umber); }
+.card[data-accent="slate"]      { --card-accent: var(--slate); }
 
 .card__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem; }
 .card__glyph { font-size: 2.9rem; line-height: 1; color: var(--card-accent); }

@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+Hebrew:wght@400;600&family=Noto+Sans+Syriac:wght@400;600&family=Noto+Sans+Ugaritic&family=Noto+Sans+Samaritan&family=Noto+Serif:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+Hebrew:wght@400;600&family=Noto+Sans+Syriac:wght@400;600&family=Noto+Sans+Ugaritic&family=Noto+Sans+Samaritan&family=Noto+Sans+Phoenician&family=Noto+Serif:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -57,7 +57,7 @@
         Follow CACCHT: <a href="https://bsky.app/profile/caccht.bsky.social" rel="me">Bluesky</a> · <a href="https://www.facebook.com/CACCHT" rel="me">Facebook</a> · <a href="https://x.com/CACCHT_" rel="me">X</a>
       </p>
       <p class="lead">No programming is needed to work with the data. In <a href="explorer/">CACCHT Explorer</a>, a program for Windows, macOS and Linux, the Samaritan Pentateuch and the Dead Sea Scrolls can be read, searched and compared side by side with the Masoretic Text of the BHSA. It is available at <a href="https://github.com/Context-Fabric/context-fabric/releases">github.com/Context-Fabric/context-fabric</a>; the latest release, <a href="https://github.com/Context-Fabric/context-fabric/releases/tag/desktop-v0.1.3">CACCHT Explorer 0.1.3</a>, runs on the new, faster Context-Fabric core and offers the Statenvertaling.</p>
-      <p class="tally"><span>Seven corpora</span><span>Five scripts</span><span>One annotation system</span></p>
+      <p class="tally"><span>Eight corpora</span><span>Six scripts</span><span>One annotation system</span></p>
       <div class="cta">
         <a class="btn btn--solid" href="#corpora">Browse the corpora</a>
         <a class="btn" href="https://github.com/CACCHT">The GitHub organization<span aria-hidden="true"> ↗</span></a>
@@ -77,7 +77,7 @@
   <div class="wrap">
     <header class="shead">
       <p class="label">Corpora</p>
-      <h2 class="shead__h">Seven datasets, free to use</h2>
+      <h2 class="shead__h">Eight datasets, free to use</h2>
       <p class="shead__p">Every dataset is a <a href="https://annotation.github.io/text-fabric/tf/">Text-Fabric</a> dataset: text and annotations stored as a graph of nodes and features, read straight into Python. Some carry word-level annotation only; others add phrase and clause structure.</p>
     </header>
 
@@ -101,6 +101,16 @@
           <dt>Source</dt><dd>מקרא על פי המסורה, Hebrew Wikisource</dd>
         </dl>
         <p class="card__links"><a href="https://github.com/MartijnNaaijer/aleppo">Repository<span aria-hidden="true"> ↗</span></a><a class="lic" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+      </article>
+
+      <article class="card" data-accent="slate">
+        <div class="card__top"><span class="card__glyph" data-script="phoenician">&#x10900;</span><span class="card__tag">Released</span></div>
+        <h3 class="card__h">Hebrew, Moabite and Deir ʿAlla Inscriptions</h3>
+        <p class="card__p">24 Iron Age inscriptions, from the Siloam tunnel and the Lachish and Arad ostraca to the Mesha stela and the Deir ʿAlla plaster texts, with BHSA morphology for every word and phrases, clauses and sentences for 17 of them. Letters are the slots, with Aḥituv’s lines and his marks for damaged and restored letters.</p>
+        <dl class="facts">
+          <dt>Source</dt><dd>ETCBC extrabiblical database (SynVar project, 2013–2017); lines after Aḥituv, <em>Echoes from the Past</em></dd>
+        </dl>
+        <p class="card__links"><a href="https://github.com/MartijnNaaijer/inscriptions">Repository<span aria-hidden="true"> ↗</span></a><a href="https://doi.org/10.5281/zenodo.24815984">DOI<span aria-hidden="true"> ↗</span></a><a class="lic" href="data-use.html">CC BY-NC 4.0</a></p>
       </article>
 
       <article class="card" data-accent="green">
@@ -355,7 +365,7 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
   </div>
 </footer>
 
-<!-- Structured data: the organization and the seven datasets, for Google Dataset Search. -->
+<!-- Structured data: the organization and the eight datasets, for Google Dataset Search. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -657,6 +667,35 @@ A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
           "name": "Kseniia Yerofeieva"
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.24815984",
+      "name": "Inscriptions: Hebrew, Moabite and Deir Alla inscriptions (Text-Fabric dataset)",
+      "description": "24 Iron Age inscriptions (22 Hebrew, the Mesha stela and the Deir Alla plaster texts) with BHSA morphology, syntax for 17 texts, and letters as slots with lines and epigraphic marks after Ahituv. Based on work of the SynVar project at the ETCBC (2013-2017).",
+      "url": "https://github.com/MartijnNaaijer/inscriptions",
+      "isAccessibleForFree": true,
+      "inLanguage": "hbo",
+      "keywords": [
+        "Hebrew inscriptions",
+        "epigraphy",
+        "Moabite",
+        "linguistic annotation",
+        "Text-Fabric"
+      ],
+      "creator": {
+        "@id": "https://caccht.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://caccht.github.io/#org"
+      },
+      "identifier": "https://doi.org/10.5281/zenodo.24815984",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "Zenodo",
+        "url": "https://zenodo.org/"
+      }
     },
     {
       "@type": "Dataset",
