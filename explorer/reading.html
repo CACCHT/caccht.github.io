@@ -45,7 +45,7 @@
   <div class="wrap doc">
     <nav class="toc" aria-label="Contents of the guide">
       <p class="toc__h">CACCHT Explorer guide</p>
-      <ol><li><a href="index.html">Guide to CACCHT Explorer</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="datasets.html">The datasets</a></li><li><a href="interfaces.html">The five ways of working</a></li><li><span class="is-here" aria-current="page">Reading and comparing</span></li><li class="sub"><a href="#going-to-a-passage">Going to a passage</a></li><li class="sub"><a href="#choosing-texts">Choosing texts</a></li><li class="sub"><a href="#vocalized-or-unvocalized">Vocalized or unvocalized</a></li><li class="sub"><a href="#reading-side-by-side">Reading side by side</a></li><li class="sub"><a href="#differences">Differences</a></li><li class="sub"><a href="#the-scrolls-by-biblical-book">The scrolls by biblical book</a></li><li><a href="words.html">Words</a></li><li><a href="searching.html">Searching</a></li><li><a href="search-examples.html">Search examples</a></li><li><a href="concordance.html">The Concordance</a></li><li><a href="asking-claude.html">Asking Claude or ChatGPT</a></li><li><a href="adding-texts.html">Adding texts</a></li><li><a href="notes-and-citing.html">Notes, workspaces and citing</a></li><li><a href="problems.html">Questions and problems</a></li></ol>
+      <ol><li><a href="index.html">Guide to CACCHT Explorer</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="datasets.html">The datasets</a></li><li><a href="interfaces.html">The five ways of working</a></li><li><span class="is-here" aria-current="page">Reading and comparing</span></li><li class="sub"><a href="#going-to-a-passage">Going to a passage</a></li><li class="sub"><a href="#choosing-texts">Choosing texts</a></li><li class="sub"><a href="#vocalized-or-unvocalized">Vocalized or unvocalized</a></li><li class="sub"><a href="#reading-side-by-side">Reading side by side</a></li><li class="sub"><a href="#differences">Differences</a></li><li class="sub"><a href="#the-scrolls-by-biblical-book">The scrolls by biblical book</a></li><li class="sub"><a href="#the-text-hierarchy">The text hierarchy</a></li><li><a href="words.html">Words</a></li><li><a href="searching.html">Searching</a></li><li><a href="search-examples.html">Search examples</a></li><li><a href="concordance.html">The Concordance</a></li><li><a href="asking-claude.html">Asking Claude or ChatGPT</a></li><li><a href="adding-texts.html">Adding texts</a></li><li><a href="notes-and-citing.html">Notes, workspaces and citing</a></li><li><a href="problems.html">Questions and problems</a></li></ol>
     </nav>
 
     <div class="doc__main">
@@ -113,6 +113,58 @@
 <li><code>[…]</code> is lost text;</li>
 <li><em>also non-biblical</em> (or <code>*</code> in Parallel) marks a text that the edition also lists among the non-biblical material: its identification is disputed, or the scroll is partly non-biblical.</li>
 </ul>
+<h2 id="the-text-hierarchy">The text hierarchy</h2>
+<p><em>Hierarchy</em> in Panes shows how the clauses of a chapter of the BHSA depend on each other. Each line is a clause atom (a clause, or a part of one that is interrupted), indented under the one it depends on, its mother. The ETCBC calls this display CTT, <em>Coded Text Tabulated</em>.</p>
+<figure><a href="images/hierarchy.png"><img src="images/hierarchy.png" alt="Genesis 3 as a hierarchy: the mother and daughters of the clause pointed at are coloured" loading="lazy"></a><figcaption>Genesis 3 as a hierarchy: the mother and daughters of the clause pointed at are coloured</figcaption></figure>
+<ul>
+<li><em>Hebrew</em> shows the tree growing from the right; <em>Transliteration</em> shows the ETCBC&#39;s transliteration, with the tree on the left.</li>
+<li>Point at a line to see its mother (gold) and what depends directly on it (blue). Click the code under <em>Mother</em> to go to the mother.</li>
+<li><code>−</code> before a line folds away what is under it, <code>+</code> shows it again; <em>Fold all</em> leaves the main lines, <em>Unfold all</em> shows everything.</li>
+<li>A box surrounds text of another type than its surroundings: solid for direct speech, dashed for a story within speech.</li>
+<li>A line down the side leads to the next clause with the same mother.</li>
+<li>Hover over a word for its gloss and morphology, or click it for everything about it.</li>
+<li><em>Codes</em> shows or hides the codes. Beside another pane they are hidden at first, to leave room for the text.</li>
+<li><em>Copy as CTT</em> and <em>Download CTT</em> give the chapter as plain text in the layout of the ETCBC&#39;s files.</li>
+</ul>
+<p>The codes, which are explained when you hover over them:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>Verb</em></td>
+<td>person, number and gender of the predicate: <code>3sgM</code></td>
+</tr>
+<tr>
+<td><em>Type</em></td>
+<td>the type of clause: <code>WayX</code> a wayyiqtol with a subject, <code>NmCl</code> a nominal clause</td>
+</tr>
+<tr>
+<td><em>Mother</em></td>
+<td>the type of the mother (<code>&lt;&lt; WayX</code>), the relation to it (<code>[attrib.]</code>), <code>[Q]</code> for direct speech, <code>[R]</code> for the root</td>
+</tr>
+<tr>
+<td><em>Text</em></td>
+<td>the text type: <code>N</code> narrative, <code>D</code> discursive, <code>Q</code> quotation, <code>?</code> unknown; <code>NQ</code> is a quotation in a narrative</td>
+</tr>
+<tr>
+<td><em>Par.</em></td>
+<td>the paragraph</td>
+</tr>
+<tr>
+<td><em>No.</em></td>
+<td>the number of the clause atom in the chapter</td>
+</tr>
+<tr>
+<td><em>Level</em></td>
+<td>the depth in the tree, with two marks: <code>#</code> a new paragraph, <code>q</code> direct speech, <code>d</code> defective, <code>l</code> ellipsis, and others</td>
+</tr>
+</tbody></table>
+<p>After each phrase stands its function, such as <code>Su</code> subject, <code>Pr</code> predicate and <code>Ob</code> object.</p>
+<p>The tree is made from the BHSA you have open. The ETCBC&#39;s own CTT files may differ from it here and there.</p>
 <nav class="guide-pn" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap" aria-label="Previous and next"><a rel="prev" href="interfaces.html"><span>Previous:</span> The five ways of working</a><a rel="next" href="words.html"><span>Next:</span> Words</a></nav>
       </div>
     </div>
