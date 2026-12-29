@@ -67,7 +67,7 @@
 </ul>
 <p>An assistant can be wrong. Check the template, and look at a few results before you trust a count.</p>
 <h2 id="setting-it-up">Setting it up</h2>
-<p><strong>Always first:</strong> start CACCHT Explorer and keep it running. The assistant talks to the running program.</p>
+<p><strong>HTTP setups and <code>.mcpb</code>:</strong> start CACCHT Explorer first and keep it running, as the assistant talks to the running program. (When configured to run <code>cfabric-browser mcp</code> directly, the assistant can start the Explorer automatically.)</p>
 <p>The Explorer&#39;s address for assistants is <code>http://127.0.0.1:8107/mcp</code>. 8107 is the program&#39;s usual port. If another program had taken it, the log (<code>.cfabric/logs/cfabric-browser.log</code> in your home folder) gives the address with the port the Explorer uses; installed with pip, the terminal shows it.</p>
 <h3 id="in-claude-desktop">In Claude Desktop</h3>
 <ol>
@@ -99,7 +99,7 @@
 </code></pre>
 <h3 id="in-chatgpt-or-codex">In ChatGPT or Codex</h3>
 <blockquote>
-<p><strong>New, and not yet tried with ChatGPT itself.</strong> Please tell us how it goes (see <a href="problems.html">Questions and problems</a>).</p>
+<p><strong>New, and tried by few people with ChatGPT itself.</strong> Please tell us how it goes (see <a href="problems.html">Questions and problems</a>).</p>
 </blockquote>
 <p>This works through Codex, OpenAI&#39;s assistant for working on a computer: in the ChatGPT desktop app, in Codex&#39;s own app, and in a terminal. The ChatGPT desktop app may offer it only when you work with Codex there, not in an ordinary chat. All of these share their settings: what you add in one, the others have too.</p>
 <p><strong>In the ChatGPT desktop app:</strong> open <em>Settings → MCP servers</em> and choose <em>Add server</em>. Give it the name <code>caccht-explorer</code>, choose <em>Streamable HTTP</em>, and enter the address</p>

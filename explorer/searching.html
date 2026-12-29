@@ -193,7 +193,7 @@ w1 &lt;: w2
 <p>A result is a combination of objects, one for each line of the template. So <code>verse</code> with two words under it gives a result for every pair of such words in a verse, not one per verse: <em>verses with both אלהים and ברא</em> gives 21 results, in 12 verses. Put what you want to count at the top, or alone.</p>
 <p>More templates, with relations such as “starts at the same word” and comparisons of features, are in <a href="search-examples.html">Search examples</a>.</p>
 <h3 id="when-a-template-is-wrong">When a template is wrong</h3>
-<p>The editor checks the template as you type and marks a line it can&#39;t use in red, and a red box under the editor says why (<em>Unknown feature &quot;…&quot;</em>, for instance). Templates that find nothing usually have a value in English (<code>sp=noun</code> instead of <code>subs</code>), a lexeme without its ending (<code>HLK</code> instead of <code>HLK[</code>), or an English book name (<code>Psalms</code> instead of <code>Psalmi</code>).</p>
+<p>The editor checks the template as you type and marks invalid lines inside the editor (hover over a marked line for the reason). After clicking <em>Search</em>, a red box under the editor lists any errors (<em>Unknown feature &quot;…&quot;</em>, for instance). Templates that find nothing usually have a value in English (<code>sp=noun</code> instead of <code>subs</code>), a lexeme without its ending (<code>HLK</code> instead of <code>HLK[</code>), or an English book name (<code>Psalms</code> instead of <code>Psalmi</code>).</p>
 <h2 id="search-terms">Search terms</h2>
 <p>To search without writing a template, start from words in the text:</p>
 <ol>
@@ -236,7 +236,7 @@ w1 &lt;: w2
 <p><em>Cite</em> gives a citation of the search: the corpus and its version, the template, the number of results, and the versions of the Explorer and Context-Fabric.</p>
 <h2 id="limits">Limits</h2>
 <ul>
-<li>A search stops after 60 seconds: <em>Stopped after 60s with … results. Narrow the template</em>. Most searches take less than a second.</li>
+<li>A search stops after 60 seconds: <em>Stopped after 60s with … results. Narrow the template, or raise --timeout.</em> Most searches take less than a second.</li>
 <li>A search stops at 500,000 results (<em>First … results (stopped at the limit)</em>).</li>
 <li>Two searches run at a time; another waits (<em>Waiting for a free search worker…</em>).</li>
 <li>The program keeps the last 100 searches. An older link runs its search again.</li>
