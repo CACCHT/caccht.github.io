@@ -58,7 +58,7 @@
 <p>CACCHT Explorer is a program for reading, searching and comparing the Hebrew Bible (the BHSA), the Samaritan Pentateuch and the Dead Sea Scrolls, side by side. It runs on your own computer, needs no internet connection once the texts are there, and you don&#39;t need to install Python or anything else for it. It reads the same data as <a href="https://annotation.github.io/text-fabric/" rel="noopener">Text-Fabric</a>, through Context-Fabric, the engine underneath.</p>
 <p>The Explorer is new, and still growing. Please report what goes wrong, and what you would like to see, in an <a href="https://github.com/Context-Fabric/context-fabric/issues" rel="noopener">issue</a> or by email to <a href="mailto:martijn.naaijer@uzh.ch">martijn.naaijer@uzh.ch</a>.</p>
 <h2 id="download">Download</h2>
-<p>The program is on the <a href="https://github.com/Context-Fabric/context-fabric/releases" rel="noopener">releases page</a> of Context-Fabric on GitHub. Take the release marked <em>Latest</em> (such as <em>CACCHT Explorer 0.1.5</em>), and under <em>Assets</em> the file for your computer:</p>
+<p>The program is on the <a href="https://github.com/Context-Fabric/context-fabric/releases" rel="noopener">releases page</a> of Context-Fabric on GitHub. Take the release marked <em>Latest</em> (such as <em>CACCHT Explorer 0.1.6</em>), and under <em>Assets</em> the file for your computer:</p>
 <table>
 <thead>
 <tr>
@@ -145,16 +145,24 @@ caccht-explorer
 <td>The dictionaries you add (BDB).</td>
 </tr>
 <tr>
+<td><code>.cfabric/annotations</code></td>
+<td>Your notes.</td>
+</tr>
+<tr>
 <td><code>.cfabric/window</code></td>
-<td>The program&#39;s settings, your notes and your saved workspaces. Installed with pip and used in a web browser, the web browser keeps these.</td>
+<td>The program&#39;s settings and your saved workspaces. Installed with pip and used in a web browser, the web browser keeps these.</td>
 </tr>
 <tr>
 <td><code>.cfabric/logs</code></td>
 <td>The log, <code>cfabric-browser.log</code>, to send along when something goes wrong. Installed with pip, the messages are in the terminal instead.</td>
 </tr>
 <tr>
-<td><code>.cfabric/downloads</code>, <code>.cfabric/translations</code></td>
-<td>The downloaded files, kept so that a download need not be repeated. They may be deleted.</td>
+<td><code>.cfabric/translations</code></td>
+<td>The downloaded translation source files, kept so that a download need not be repeated. They may be deleted.</td>
+</tr>
+<tr>
+<td><code>.cfabric/downloads</code></td>
+<td>Temporary folder for corpus archives, deleted after unpacking. A failed, cancelled, or corrupt download is deleted immediately; an archive stays here only if it finished downloading and passed checksum verification and a later step (such as downloading an extra file or unpacking) failed.</td>
 </tr>
 </tbody></table>
 <p>Folders whose name begins with a dot are hidden. On a Mac, press <em>Cmd+Shift+.</em> in the Finder to see them; in the Windows Explorer, choose <em>View → Show → Hidden items</em>.</p>

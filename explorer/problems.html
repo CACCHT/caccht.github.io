@@ -59,6 +59,8 @@
 <ul>
 <li><strong>Windows says <em>Windows protected your PC</em>, or macOS won&#39;t open it.</strong> The program isn&#39;t signed yet; see <a href="getting-started.html#starting-the-program">Starting the program</a> for how to open it anyway.</li>
 <li><strong>On Windows, nothing happens, or the window stays empty.</strong> Right-click the downloaded zip, choose <em>Properties</em>, tick <em>Unblock</em>, and unpack it again. Keep the folder <code>cfabric-browser</code> together: the program needs its <code>_internal</code> folder.</li>
+<li><strong>The window says that CACCHT Explorer could not load its interface, or <em>Something went wrong</em>.</strong> Click <em>Reload</em>. If it comes back, please send the log; see <a href="#the-log">The log</a>.</li>
+<li><strong>Notes from before version 0.1.6 are missing.</strong> They belonged to the address the program had then, usually with port 8107 but sometimes 8108. Please <a href="#reporting-a-problem">tell us</a>, and we&#39;ll help you get them back.</li>
 <li><strong>A message says <em>CACCHT Explorer could not start</em>.</strong> The log says why; see <a href="#the-log">The log</a>.</li>
 <li><strong>On Linux, a web browser opens instead of a window.</strong> The window needs GTK with WebKit2GTK, or Qt with WebEngine. In the web browser, the program works the same.</li>
 </ul>
@@ -70,10 +72,10 @@
 <h2 id="something-doesn39t-work">Something doesn&#39;t work</h2>
 <ul>
 <li><strong>A corpus doesn&#39;t open</strong> (<em>Could not open it: …</em>). Close the program and start it again. If it still fails, delete the corpus&#39; <code>.cfr</code> folder (in <code>text-fabric-data/github/&lt;organisation&gt;/&lt;corpus&gt;/tf/&lt;version&gt;</code> in your home folder): the program then prepares it again. If that doesn&#39;t help, download it again from the library.</li>
-<li><strong>A download fails</strong> (<em>Could not download it: …</em>). Check the internet connection and click <em>Try again</em>; what was downloaded already is kept.</li>
+<li><strong>A download fails</strong> (<em>Could not download it: …</em>). Check the internet connection and click <em>Try again</em>. A failed, cancelled, or corrupt download is deleted immediately; a corpus archive stays in <code>.cfabric/downloads</code> only if it finished downloading and passed checksum verification and a later step (such as downloading an extra file or unpacking) failed (archives are deleted once unpacked). <code>.cfabric/translations</code> retains downloaded translation source files.</li>
 <li><strong>The page says <em>The browser server cannot be reached</em>.</strong> The program has stopped, or was closed while the page was still open in a web browser. Start the program again and reload the page.</li>
 <li><strong>Hovering over a word shows a single letter</strong>, or the text looks otherwise wrong. If you have your own display settings in <code>.cfabric/display</code> in your home folder, move them away and start the program again: they take precedence over the program&#39;s.</li>
-<li><strong>Claude or ChatGPT can&#39;t reach the program.</strong> The program must be running first. See <a href="asking-claude.html#setting-it-up">Asking Claude or ChatGPT</a>.</li>
+<li><strong>Claude or ChatGPT can&#39;t reach the program.</strong> HTTP setups and the <code>.mcpb</code> extension require the Explorer to be running first, while <code>cfabric-browser mcp</code> can start it automatically. See <a href="asking-claude.html#setting-it-up">Asking Claude or ChatGPT</a>.</li>
 </ul>
 <h2 id="the-log">The log</h2>
 <p>The program writes what it does, and any error, to a log: <code>.cfabric/logs/cfabric-browser.log</code> in your home folder. It starts afresh each time the program starts. The log also gives the address the program uses, such as <code>http://localhost:8107/</code>: 8107 is the usual port, and if another program has taken it, the Explorer takes the next free one.</p>
