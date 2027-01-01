@@ -19,6 +19,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://caccht.github.io/example-lo.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://caccht.github.io/cite.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
