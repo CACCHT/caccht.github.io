@@ -3,23 +3,26 @@
 The website of **CACCHT** — Creating Annotated Corpora of Classical Hebrew Texts —
 published at <https://caccht.github.io>.
 
-CACCHT prepares linguistically annotated editions of ancient Semitic texts and
-releases them openly, so they can be used for research and education. The project
-is a collaboration of Martijn Naaijer (University of Zurich), Willem van Peursen
+CACCHT prepares linguistically annotated editions of ancient Semitic and related
+texts and releases them openly for research and education. It is
+an initiative of Robert Rezetko (University of Arizona and University of
+Copenhagen) and Martijn Naaijer (University of Zurich, PI), with Willem van Peursen
 (Vrije Universiteit Amsterdam), Oliver Glanz (Andrews University), Christian Canu
-Højgaard (Fjellhaug International University College), Martin Ehrensvärd and
-Robert Rezetko (University of Copenhagen).
+Højgaard (Fjellhaug International University College), Martin Ehrensvärd (University
+of Copenhagen) and Aren Wilson-Wright (University of Chicago).
 
 ## The datasets
 
 | Corpus | Repository |
 | --- | --- |
 | The Dead Sea Scrolls | <https://github.com/etcbc/dss> |
+| The Aleppo Codex | <https://github.com/MartijnNaaijer/aleppo> |
+| Hebrew, Moabite and Deir ʿAlla Inscriptions | <https://github.com/MartijnNaaijer/inscriptions> |
 | The ETCBC Syriac Corpus | <https://github.com/etcbc/syriac> |
 | The Samaritan Pentateuch | <https://github.com/DT-UCPH/sp> |
 | The ETCBC Targum Corpus | <https://github.com/ETCBC/targum> |
 | The Copenhagen Ugaritic Corpus | <https://github.com/dt-ucph/cuc> |
-| The Septuagint | <https://github.com/CenterBLC/MT-LXX> |
+| The Septuagint | <https://github.com/CenterBLC/LXX> |
 
 All of them are [Text-Fabric](https://annotation.github.io/text-fabric/tf/)
 datasets and follow, where possible, the annotation conventions of the
