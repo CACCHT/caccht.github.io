@@ -450,3 +450,14 @@ main th { font-family: var(--f-head); font-weight: 600; }
 .feature + .feature { margin-top: clamp(2rem, 5vw, 3.2rem); }
 .feature__h { font-family: var(--f-head); font-weight: 600; font-size: 1.3rem; line-height: 1.25; margin: 0 0 0.6rem; }
 .feature p { margin: 0 0 0.8rem; }
+
+/* ── Tables of counts ────────────────────────────────── */
+
+main table.count { display: table; width: 100%; max-width: 44rem; margin: 0 0 1.6rem; }
+.count caption { text-align: left; font-family: var(--f-head); font-size: 0.95rem; color: var(--muted); padding-bottom: 0.5rem; }
+main .count th, main .count td { padding: 0.55rem 1rem 0.55rem 0; }
+main .count td, main .count thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+main .count th:last-child, main .count td:last-child { padding-right: 0; }
+main .count td:last-child { font-family: var(--f-head); font-weight: 600; color: var(--accent); }
+.count__p { max-width: 70ch; margin: 0 0 1rem; }
+@media (max-width: 520px) { .count { font-size: 0.9rem; } main .count th, main .count td { padding-right: 0.6rem; } }
