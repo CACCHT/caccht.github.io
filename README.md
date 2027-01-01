@@ -36,6 +36,8 @@ the files are published exactly as they are.
 ```
 index.html          the page
 data-use.html       the data-use (licensing) statement
+cite.html           how to cite the datasets
+used-by.html        research and applications that use the data
 search-examples.html 50 search templates for the BHSA
 explorer/           the CACCHT Explorer guide, built from context-fabric
                     (libs/explorer/guide, frontend/scripts/guide.mjs)
