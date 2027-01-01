@@ -52,18 +52,18 @@
     <div class="hero__text">
       <p class="eyebrow">Creating Annotated Corpora of Classical Hebrew Texts</p>
       <h1 class="hero__title">Ancient Semitic<br>texts, published<br>as <em>data</em>.</h1>
-      <p class="lead">CACCHT prepares linguistically annotated editions of ancient Semitic texts and releases them openly, so that a question about grammar, syntax or textual variation can be answered by running code over a whole corpus.</p>
+      <p class="lead">CACCHT publishes linguistically annotated editions of ancient Semitic texts, free for research and teaching. Search for a word or a grammatical form in the Hebrew Bible, the Samaritan Pentateuch or the Dead Sea Scrolls, and compare how each text has it.</p>
+      <p class="lead">You don’t need to program: <a href="explorer-program.html">CACCHT Explorer</a> is a free program for reading, searching and comparing the texts. If you do, every corpus can be loaded in <a href="#method">Python</a>.</p>
+      <div class="cta">
+        <a class="btn btn--solid" href="explorer-program.html">Try the Explorer</a>
+        <a class="btn" href="#corpora">Browse the corpora</a>
+      </div>
+      <p class="tally"><span>Eight corpora</span><span>Six scripts</span><span>One annotation system</span></p>
       <p class="hero__meta">
         CACCHT is an initiative of <a href="https://www.robertrezetko.com">Robert Rezetko</a> and <a href="https://github.com/MartijnNaaijer">Martijn Naaijer</a> (PI).<br>
         Get in touch: <a href="mailto:martijn.naaijer@uzh.ch">martijn.naaijer@uzh.ch</a><br>
         Follow CACCHT: <a href="https://bsky.app/profile/caccht.bsky.social" rel="me">Bluesky</a> · <a href="https://www.facebook.com/CACCHT" rel="me">Facebook</a> · <a href="https://x.com/CACCHT_" rel="me">X</a>
       </p>
-      <p class="lead">No programming is needed to work with the data. In <a href="explorer/">CACCHT Explorer</a>, a program for Windows, macOS and Linux, the Samaritan Pentateuch and the Dead Sea Scrolls can be read, searched and compared side by side with the Masoretic Text of the BHSA. It is available at <a href="https://github.com/Context-Fabric/context-fabric/releases">github.com/Context-Fabric/context-fabric</a>; the latest release, <a href="https://github.com/Context-Fabric/context-fabric/releases/tag/desktop-v0.1.6">CACCHT Explorer 0.1.6</a>, runs on the new, faster Context-Fabric core and offers the Statenvertaling.</p>
-      <p class="tally"><span>Eight corpora</span><span>Six scripts</span><span>One annotation system</span></p>
-      <div class="cta">
-        <a class="btn btn--solid" href="#corpora">Browse the corpora</a>
-        <a class="btn" href="https://github.com/CACCHT">The GitHub organization<span aria-hidden="true"> ↗</span></a>
-      </div>
     </div>
 
     <!-- The CACCHT mark -->
@@ -182,14 +182,14 @@
 
     <div class="feature">
       <figure class="shot">
-        <a href="explorer/"><img src="explorer/images/differences.png" alt="CACCHT Explorer showing Exodus 20 in the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls, with the differences marked" width="1280" height="760" loading="lazy"></a>
+        <a href="explorer-program.html"><img src="explorer/images/differences.png" alt="CACCHT Explorer showing Exodus 20 in the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls, with the differences marked" width="1280" height="760" loading="lazy"></a>
         <figcaption>Exodus 20:17 in the BHSA, the Samaritan Pentateuch and the scrolls; the words that differ are marked.</figcaption>
       </figure>
 
-      <a class="tool" href="explorer/">
+      <a class="tool" href="explorer-program.html">
         <span class="tool__label">Program</span>
         <span class="tool__h">CACCHT Explorer</span>
-        <span class="tool__p">Read, search and compare the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls side by side, on your own computer and without an internet connection. Five views, from verse-aligned columns to an interlinear and a concordance, and the BDB dictionary, the JPS 1917 translation and the Statenvertaling can be added. Released at github.com/Context-Fabric/context-fabric; the guide explains how to use it.<span class="tool__go" aria-hidden="true"> →</span></span>
+        <span class="tool__p">Read, search and compare the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls side by side, on your own computer and without an internet connection. Five views, from verse-aligned columns to an interlinear and a concordance, and the BDB dictionary, the JPS 1917 translation and the Statenvertaling can be added.<span class="tool__go" aria-hidden="true"> →</span></span>
       </a>
 
     </div>
@@ -267,7 +267,7 @@
         <h3 class="method__h">Read it with Text-Fabric</h3>
         <p>Nothing needs downloading by hand. Point <a href="https://annotation.github.io/text-fabric/tf/">Text-Fabric</a> at a dataset and it fetches the data, then gives you nodes, features and a search language over them — in a Jupyter notebook, or in the browser it ships with.</p>
         <p>The same datasets can be read with <a href="https://context-fabric.ai/">Context-Fabric</a>, an API-compatible engine that loads them with a far smaller memory footprint and exposes them to AI agents over MCP.</p>
-        <p>If you'd rather not program, <a href="explorer/">CACCHT Explorer</a>, built on Context-Fabric, lets you read and search the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls.</p>
+        <p>If you'd rather not program, <a href="explorer-program.html">CACCHT Explorer</a>, built on Context-Fabric, lets you read and search the BHSA, the Samaritan Pentateuch and the Dead Sea Scrolls.</p>
         <pre class="code"><code><span class="c-k">from</span> tf.app <span class="c-k">import</span> use
 A = use(<span class="c-s">'dt-ucph/sp'</span>)</code></pre>
         <pre class="code"><code>tf dt-ucph/sp</code></pre>
