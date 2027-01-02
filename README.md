@@ -5,8 +5,8 @@ published at <https://caccht.github.io>.
 
 CACCHT prepares linguistically annotated editions of ancient Semitic and related
 texts and releases them openly for research and education. It is
-an initiative of Robert Rezetko (University of Arizona and University of
-Copenhagen) and Martijn Naaijer (University of Zurich, PI), with Willem van Peursen
+co-directed by Robert Rezetko (University of Arizona and University of
+Copenhagen) and Martijn Naaijer (University of Zurich), with Willem van Peursen
 (Vrije Universiteit Amsterdam), Oliver Glanz (Andrews University), Christian Canu
 Højgaard (Fjellhaug International University College), Martin Ehrensvärd (University
 of Copenhagen) and Aren Wilson-Wright (University of Chicago).
